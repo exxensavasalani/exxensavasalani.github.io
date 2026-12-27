@@ -1,0 +1,23 @@
+{
+  "name": "EXXEN SAVAŞ ALANI",
+  "short_name": "EXXEN SAVAŞ ALANI",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#070f16",
+  "theme_color": "#091219",
+  "icons": [
+    {
+      "src": "./asker.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./asker512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
